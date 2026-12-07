@@ -1,2 +1,1 @@
-# MGVLTrack: Robust Satellite Video Tracking via Motion-Guided
-# Vision-Language Fusion
+# MGVLTrack: Robust Satellite Video Tracking via Motion-Guided Vision-Language Fusion
